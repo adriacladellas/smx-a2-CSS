@@ -1,0 +1,262 @@
+/* ============================================
+RESET I BASE
+============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a202c;
+  line-height: 1.6;
+  background-color: #f7fafc;
+}
+
+/* ============================================
+MENÚ NAVIGATION STICKY
+============================================ */
+header {
+  position: fixed;
+  background-color: transparent;
+  text-align: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+}
+
+
+.logo span {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+
+header img {
+  width: 3rem;
+  filter: invert(100%);
+  margin-right: 0.5rem;
+  vertical-align: middle;
+  margin-top: 0.25rem;
+}
+
+.nav-menu {
+  text-align: center;
+  display: inline-block;
+  padding-left: 1rem;
+  max-width: 600px;
+  
+}
+
+nav li {
+  display: inline-block;
+  margin: 0.5rem;
+  border-radius: 6px;
+  padding: 0 0.2rem;
+  border:  solid 1px white;
+  text-decoration: none;
+  
+}
+
+nav a {
+  color: white;
+
+}
+
+
+
+/* ============================================
+HERO SECTION AMB PARALLAX
+============================================ */
+.hero {
+  background-image: url(../img/hero-section.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 100vh;
+  text-align: center;
+  padding-top: 10rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.hero-content {
+  color: white;
+  text-shadow: 0 0 5px black;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+}
+
+.btn-glass {
+  color: #ffffff;
+  border: solid 1px rgb(255, 255, 255, 0.25);
+  border-radius: 1.5rem;
+  line-height: 5rem;
+  padding: 1rem;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(3px);
+}
+/* ============================================
+SECCIÓ DESTINACIONS POPULARS
+============================================ */
+#destinacions {
+  max-width: 110%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  margin-top: 1.5rem;
+}
+
+.section-description {
+  text-align: center;
+  margin-top: -1.5rem;
+}
+
+.travel-card {
+  display: inline-block;
+  vertical-align: top;
+  border: solid white;
+  max-width: 30%;
+  border-radius: 1rem;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  margin: 1%;
+}
+
+.article img {
+  width: 100%;
+}
+
+.card-content h3 {
+  font-size: 1.5rem;
+  margin: 1rem;
+}
+
+.card-content{
+  margin-bottom: 2rem;
+}
+
+.card-content p {
+  margin-top: 1rem;
+  margin: 1rem;
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.card-price {
+  padding: 1rem;
+  color: #43c2a5;
+  font-weight: bold;
+  font-size: 2rem;
+  margin: 1rem 0 1.5rem 0;
+  font-size: 2rem;
+}
+
+.btn-card {
+  border: solid 1px #3498db;
+  background-color: #3498db;
+  border-radius: 10px;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 1rem;
+  margin-left: 1rem;
+}
+
+/* ============================================
+OFERTES DESTACADES
+============================================ */
+.card-container img {
+  max-width: 100%;
+}
+
+.featured-card {
+  max-width: 22.5%;
+  margin: 1%;
+  display: inline-block;
+  box-shadow: 0px 3px 20px rgb(0, 0, 0.15);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.featured-badge {
+  background-color: #dc4637;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  padding: 1rem;
+  text-transform: uppercase;
+}
+
+
+.featured-content {
+  padding: 1rem;
+}
+
+
+.featured-card h3 {
+  margin-bottom: 1rem;
+}
+
+.featured-card p {
+  margin-bottom: 1rem;
+}
+
+.featured-price {
+  margin-bottom: 1rem;
+  color: #e74c3c;
+  font-weight: bold;
+  text-decoration: line-through;
+  font-size: 1.1rem;
+}
+
+
+.featured-price-new {
+  color: #33bc9c;
+  font-weight: bold;
+  font-size: 1.7rem;
+}
+
+
+/* ============================================
+FOOTER
+============================================ */
+footer {
+  margin-top: 0.5rem;
+  background-color: #293242;
+  text-align: center;
+  padding: 2rem;
+}
+
+footer h3 {
+  color: #1abc9c;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+footer p {
+  color: white;
+  font-size: 0.8rem;
+}
+
+
+
+
